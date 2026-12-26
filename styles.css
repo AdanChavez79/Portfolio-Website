@@ -296,6 +296,16 @@ nav li {
     border: 3px solid white;
 
 }
+.carousel-control-next,
+.carousel-control-prev {
+    width: fit-content;
+    height: fit-content;
+    padding: 0;
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+}
+
 
 .btn {
     border-color: #000000;
@@ -357,7 +367,7 @@ nav li {
 .contact-content {
     display: flex;
     justify-content: center;
-    margin-bottom: 4rem;
+    margin-bottom: 8rem;
     gap: 2rem;
 }
 
@@ -509,7 +519,6 @@ nav li {
 
         font-size: 20px;
     }
-
 
 
 }
